@@ -153,8 +153,12 @@ arch_agent/
 
 ---
 
-## 6. Optional Editorial Finishing Prompt Template
+## 6. Optional Cherry on the Cake — Gemini Nano Banana 3 Finishing Prompts
 
-When applying subtle photographic finishing on top of a Cycles ground-truth render in a multimodal image editor:
+When polishing physically lit Cycles renders (or generating a silent virtual visit video) in **Gemini Nano Banana 3** / Gemini video:
 
-> *"Enhance this architectural interior photograph for magazine-grade photorealism. **Strictly preserve** all architectural geometry, wall proportions, window frames, furniture dimensions, camera perspective, and sunlight/shadow direction. Refine only subtle micro-details: realistic fabric weave and natural creases, fine wood pores, subtle painted plaster micro-texture, natural metallic reflections, and gentle photographic film grain. Shot on 24mm tilt-shift lens, architectural photography."*
+- **Photorealistic Still Photo:**
+  > *"Turn this 3D render into a candid, unedited real-life photograph shot on a full-frame DSLR (28mm lens, f/5.6). Strictly preserve the exact room geometry, camera angle, proportions, furniture placement, and aspect ratio — do not add, remove, or move any object. Replace CGI smoothness with natural physical textures and subtle imperfections: slightly uneven painted plaster, real wood grain and minor wear, natural linen creases and fabric weave, deep contact shadows, faint reflections on glass and metal, and authentic daylight falloff with natural highlights near windows. True-to-life white balance, fine sensor grain, indistinguishable from a real interior photograph."*
+
+- **Silent Virtual Visit Video (always without sound):**
+  > *"Create a smooth, photorealistic architectural virtual tour video starting from this interior photo. Slowly glide forward and gently pan across the room at eye level (28mm full-frame camera on a stabilized gimbal), revealing the space naturally without warping walls or proportions. Strictly preserve the exact room layout, furniture, fabrics, mirrors, and lighting direction — do not morph, add, or remove any objects. Natural camera physics, crisp mirror reflections, subtle film grain. Completely silent video: no sound, no music, no ambient noise, no voiceover."*

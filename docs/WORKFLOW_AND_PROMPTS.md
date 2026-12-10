@@ -90,12 +90,17 @@ The assistant generates a print-ready A4 PDF with your latest room views at the 
 
 ---
 
-## Phase 6 — Optional Magazine-Grade Photo Polish & Video Tour
+## Phase 6 — Cherry on the Cake: Magazine Photo Polish & Silent Virtual Visit Video
 
-Blender produces physically accurate, true-to-scale images. If you want an extra layer of lived-in editorial micro-detail (or a short animated room walkthrough):
+Blender gives you physically accurate, true-to-scale renders. For an extra leap into 100% indistinguishable documentary photography — or a smooth virtual room tour — feed your finished renders from `renders/` into **Gemini Nano Banana 3** (and Gemini video generation) with these two concise, geometry-locked prompts:
 
-1. Open your favorite daytime/nighttime renders from `renders/` in a multimodal image/video generator (such as Gemini).
-2. Paste the geometry-preserving finishing prompt found at the bottom of [`AGENTS.md`](../AGENTS.md) so the room proportions, furniture, and lighting stay 100% faithful.
+### A. Photorealistic Photo Prompt (Gemini Nano Banana 3)
+> *"Turn this 3D render into a candid, unedited real-life photograph shot on a full-frame DSLR (28mm lens, f/5.6). Strictly preserve the exact room geometry, camera angle, proportions, furniture placement, and aspect ratio — do not add, remove, or move any object. Replace CGI smoothness with natural physical textures and subtle imperfections: slightly uneven painted plaster, real wood grain and minor wear, natural linen creases and fabric weave, deep contact shadows, faint reflections on glass and metal, and authentic daylight falloff with natural highlights near windows. True-to-life white balance, fine sensor grain, indistinguishable from a real interior photograph."*
+
+### B. Silent Virtual Visit Video Prompt *(always without sound)*
+> *"Create a smooth, photorealistic architectural virtual tour video starting from this interior photo. Slowly glide forward and gently pan across the room at eye level (28mm full-frame camera on a stabilized gimbal), revealing the space naturally without warping walls or proportions. Strictly preserve the exact room layout, furniture, fabrics, mirrors, and lighting direction — do not morph, add, or remove any objects. Natural camera physics, crisp mirror reflections, subtle film grain. Completely silent video: no sound, no music, no ambient noise, no voiceover."*
+
+*(Tip: You can pass 2 or 3 of your polished photos from different angles as start/end or reference frames for an even more consistent virtual visit!)*
 
 ---
 

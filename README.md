@@ -19,7 +19,7 @@ Everything you need is in [`docs/`](docs/):
 | Guide | What you'll learn |
 |---|---|
 | **[Getting Started](docs/GETTING_STARTED.md)** | What to install (Blender, SketchCraft, AI assistant), where to download it, and how to prepare your folder in 5 minutes |
-| **[Workflow & Example Prompts](docs/WORKFLOW_AND_PROMPTS.md)** | The exact step-by-step conversation workflow — from dropping smartphone photos in `input_assets/` to photorealistic renders and a PDF shopping list |
+| **[Workflow & Example Prompts](docs/WORKFLOW_AND_PROMPTS.md)** | Step-by-step conversation workflow — from smartphone photos in `input_assets/` to IKEA 3D staging, PDF shopping list, and bonus **Gemini Nano Banana 3** photoreal photo & silent virtual-visit video prompts |
 | **[Live Connection Setup (MCP)](docs/MCP_SETUP.md)** | Optional setup so your AI assistant can work live inside Blender and SketchCraft |
 | **[FAQ & Privacy](docs/FAQ.md)** | Common questions, computer requirements, privacy of your room photos, and how to start a new room |
 
