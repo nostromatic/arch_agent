@@ -1,32 +1,48 @@
 # ==============================================================================
 # ArchAgent — .gitignore
-# Keeps personal project assets, site photos, CAD files, Blender scenes, heavy
-# 3D/4K texture caches, and proprietary CLI binaries strictly local & private.
+# Keeps personal photos, CAD files, Blender scenes, renders, heavy 4K texture
+# caches, and platform binaries private while tracking empty .gitkeep folders so
+# the workspace structure is ready immediately after cloning.
 # ==============================================================================
 
-# --- Private Project Data & Deliverables ---
-input_assets/
-projects/
-exports/
-blender/
-renders/
+# --- Private Project Folders (keep folder structure via .gitkeep only) ---
+input_assets/*
+!input_assets/.gitkeep
+
+cli/*
+!cli/.gitkeep
+
+projects/*
+!projects/.gitkeep
+
+exports/*
+!exports/.gitkeep
+
+blender/*
+!blender/.gitkeep
+
+renders/*
+!renders/.gitkeep
+
+assets/*
+!assets/ikea/
+assets/ikea/*
+!assets/ikea/.gitkeep
+
+textures/*
+!textures/polyhaven/
+textures/polyhaven/*
+!textures/polyhaven/.gitkeep
+
+# --- Private Project Deliverables & Local Room Scripts ---
 shopping_list_*.md
 shopping_list_*.pdf
-
-# --- Local Project-Specific Scripts (keep personal room builders untracked) ---
 scripts/*etat_des_lieux*
 scripts/*projet1*
 scripts/fetch_ikea_chambre1.py
 scripts/fetch_ikea_lights.py
 scripts/generate_sorgmantel_texture.py
 scripts/*.jsonl
-
-# --- Proprietary / Platform Binaries ---
-cli/
-
-# --- Downloaded 3D Assets, Reference Photos & 4K PBR Texture Caches ---
-assets/
-textures/
 cache/
 
 # --- 3D, CAD & Media Artifacts ---
@@ -61,7 +77,7 @@ __pycache__/
 venv/
 env/
 
-# --- OS & IDE Files ---
+# --- OS & Editor Files ---
 .DS_Store
 Thumbs.db
 desktop.ini

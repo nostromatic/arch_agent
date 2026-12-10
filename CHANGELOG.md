@@ -9,11 +9,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [1.0.0] - 2026-12-10
 
 ### Added
-- **Agent Playbook (`AGENTS.md` v2.0):** Complete, cross-project workflow rules covering SketchCraft CAD vs. Blender 5.x Cycles division of responsibilities, Existing State vs. Design Proposal separation, semantic `Int_*` material contract, 2-point vertical architectural cameras, zero-collision Cloth drapery, real-world paint sRGB-to-Linear calibration, and daytime/nighttime lighting.
-- **Non-Destructive CAD-to-Blender Sync (`scripts/sync_sketchcraft.py`):** Replaces only `01_Architecture_FBX` and `04_Window_Portals` on FBX re-import, automatically heals opaque SketchCraft window backing polygons, generates 1:1 world-meter tangent-space `UVMap`s for 4K normal maps, adds subtle architectural edge micro-bevels, and creates Cycles Window Portals.
-- **Semantic Cycles PBR Material Library (`scripts/material_library.py`):** Automatic shader upgrades for `Int_Wall_Plaster`, `Int_Ceiling_White`, `Int_Floor_Oak`, `Int_Cabinet_*`, `Int_Counter_Quartz`, `Int_Tile_Backsplash`, `Int_Metal_*`, `Int_Brass`, `Int_Porcelain`, and shadow-bypass `Int_Glass_Arch`.
-- **Unified IKEA Fetcher (`scripts/ikea_fetch.py`):** Self-contained CLI accepting IKEA URLs or 8-digit SKUs across any IKEA locale (`--country`/`--lang`) to fetch live prices, dimensions, official reference photos, and Rotera 3D `.glb` models with persistent local caching (`assets/ikea/catalog.json`).
-- **Poly Haven CC0 4K Asset Downloader (`scripts/fetch_polyhaven_4k.py`):** CLI to download 4K PBR texture sets and 2K EXR HDRIs directly from the Poly Haven API.
-- **Cross-Platform Cycles Renderer (`scripts/render_interior.py`):** Automatic compute backend detection (`OPTIX -> CUDA -> HIP -> ONEAPI -> METAL -> CPU`) with OpenImageDenoise (`RGB_ALBEDO_NORMAL`, `ACCURATE`).
-- **Print-Ready A4 PDF Exporter (`scripts/export_shopping_list_pdf.py`):** Zero-dependency Markdown-to-PDF pipeline using headless Edge/Chrome/Chromium with clickable product links, hero render strips, and clean page breaks.
-- **Starter Room Example & Templates:** Added `examples/starter_room/build_starter_room.py`, `templates/mcp_config.example.json`, `templates/shopping_list.template.md`, `docs/MCP_SETUP.md`, `README.md`, `CONTRIBUTING.md`, `.gitignore`, `.gitattributes`, and MIT `LICENSE`.
+- **Agent Playbook (`AGENTS.md`):** End-to-end interior architecture rules for AI coding agents (Antigravity, Claude Code, OpenCode) combining SketchCraft CAD, Blender 5.x Cycles rendering, Cloth drapery, and IKEA staging.
+- **Non-Destructive CAD-to-Blender Sync (`scripts/sync_sketchcraft.py` & `scripts/material_library.py`):** Replaces only `01_Architecture_FBX` and `04_Window_Portals` on FBX re-import, strips opaque window backings, generates 1:1 world-meter UVs, and binds semantic `Int_*` PBR shaders.
+- **Unified IKEA Fetcher (`scripts/ikea_fetch.py`):** Fetches live prices, dimensions, official photos, and official Rotera 3D `.glb` models from IKEA URLs or SKUs with local caching.
+- **Poly Haven 4K PBR Downloader (`scripts/fetch_polyhaven_4k.py`):** Downloads CC0 4K textures and 2K EXR HDRIs.
+- **Cross-Platform Cycles Renderer (`scripts/render_interior.py`):** Auto-detects `OPTIX -> CUDA -> HIP -> ONEAPI -> METAL -> CPU` with OpenImageDenoise (`RGB_ALBEDO_NORMAL`, `ACCURATE`).
+- **A4 PDF Shopping List Exporter (`scripts/export_shopping_list_pdf.py`):** Converts Markdown shopping lists + renovation scope tables into print-ready A4 PDFs with clickable links.
+- **Agent-First Documentation & Templates:** Simple prompt-driven `README.md`, `docs/MCP_SETUP.md`, `templates/`, `examples/starter_room/`, `CONTRIBUTING.md`, `.gitignore`, and **Apache-2.0** `LICENSE`.

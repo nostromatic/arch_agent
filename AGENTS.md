@@ -122,9 +122,12 @@ arch_agent/
 ├── README.md                        # Full installation, MCP setup & quick-start guide
 ├── CHANGELOG.md                     # Version history
 ├── CONTRIBUTING.md                  # Contribution & validation guidelines
-├── LICENSE                          # MIT License
+├── LICENSE                          # Apache-2.0 License
 ├── docs/
-│   └── MCP_SETUP.md                 # Blender MCP & SketchCraft MCP configuration guide
+│   ├── GETTING_STARTED.md           # Plain-English installation guide
+│   ├── WORKFLOW_AND_PROMPTS.md      # Step-by-step agentic workflow & example prompts
+│   ├── MCP_SETUP.md                 # Optional live Blender & SketchCraft MCP setup
+│   └── FAQ.md                       # Common questions & privacy notes
 ├── templates/
 │   ├── mcp_config.example.json      # Copy-paste MCP server configuration
 │   └── shopping_list.template.md    # Reusable shopping list & renovation works template
