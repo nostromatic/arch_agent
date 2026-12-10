@@ -1,0 +1,72 @@
+# ==============================================================================
+# ArchAgent — .gitignore
+# Keeps personal project assets, site photos, CAD files, Blender scenes, heavy
+# 3D/4K texture caches, and proprietary CLI binaries strictly local & private.
+# ==============================================================================
+
+# --- Private Project Data & Deliverables ---
+input_assets/
+projects/
+exports/
+blender/
+renders/
+shopping_list_*.md
+shopping_list_*.pdf
+
+# --- Local Project-Specific Scripts (keep personal room builders untracked) ---
+scripts/*etat_des_lieux*
+scripts/*projet1*
+scripts/fetch_ikea_chambre1.py
+scripts/fetch_ikea_lights.py
+scripts/generate_sorgmantel_texture.py
+scripts/*.jsonl
+
+# --- Proprietary / Platform Binaries ---
+cli/
+
+# --- Downloaded 3D Assets, Reference Photos & 4K PBR Texture Caches ---
+assets/
+textures/
+cache/
+
+# --- 3D, CAD & Media Artifacts ---
+*.sketchcraft
+*.blend
+*.blend1
+*.blend2
+*.fbx
+*.obj
+*.mtl
+*.glb
+*.gltf
+*.exr
+*.hdr
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mov
+*.pdf
+
+# --- GPU / Renderer Caches ---
+optix7cache.db
+*.cache
+
+# --- Python & Bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# --- OS & IDE Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+._tmp_*.html
