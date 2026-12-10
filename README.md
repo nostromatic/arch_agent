@@ -1,6 +1,6 @@
 # ArchAgent
 
-**Design any room in 3D from a few smartphone photos — just by chatting with an AI assistant.**
+**AI-assisted interior architecture: from raw smartphone photos and real-world materials to 2D/3D models, photorealistic renders, and shopping list reports.**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-39422A.svg)](LICENSE)
 [![Blender 5.x](https://img.shields.io/badge/Blender-5.x-E87D0D.svg)](https://www.blender.org/download/)
