@@ -4,19 +4,28 @@ This guide walks you through installing everything you need in about 5–10 minu
 
 ---
 
+## Quick Automatic Setup (Windows)
+
+After downloading or cloning this folder, you can install **Blender**, **`uv`**, the **Blender MCP addon**, and generate your ready-to-paste **`mcp_config.json`** in one command:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\setup.ps1
+```
+
+Then just install **SketchCraft** (step 2 below) and open the folder in your AI assistant!
+
+---
+
 ## Step 1 — Download the 3 Free Tools
 
 ### 1. Blender (for Realistic 3D Lighting & Photos)
-- **Download:** [blender.org/download](https://www.blender.org/download/) *(version 5.0 or newer — tested on 5.3)*
+- **Download:** [blender.org/download](https://www.blender.org/download/) *(version 5.0 or newer — tested on 5.3; installed automatically by `setup.ps1` on Windows)*
 - **Install:** Run the installer with the default settings.
 - *What it does:* Turns your room layout and furniture into realistic daytime and evening interior photos.
 
 ### 2. SketchCraft (for Accurate Room Architecture)
 - **Download:** [sketchcraft.dev](https://sketchcraft.dev/)
-- **Install:** Download the **SketchCraft CLI** (and optionally the SketchCraft Desktop app if you want to view or tweak walls visually).
-- **Where to put it:** Copy the downloaded file into the **`cli/`** folder inside this project:
-  - On **Windows:** `cli/sketchcraft.exe`
-  - On **Mac / Linux:** `cli/sketchcraft`
+- **Install:** Install **SketchCraft CLI** (and optionally the SketchCraft Desktop app) on your system so `sketchcraft` is available globally in your `PATH` (for example in `%USERPROFILE%\.local\bin` on Windows or `/usr/local/bin` on Mac/Linux). Do **not** place binaries inside the project repository.
 - *What it does:* Keeps your room dimensions, walls, doors, windows, and moldings mathematically accurate.
 
 ### 3. Your AI Assistant
@@ -42,7 +51,7 @@ git clone git@github.com:nostromatic/arch_agent.git
 
 *(If you prefer not to use commands, click **Code → Download ZIP** on GitHub and unzip it anywhere, such as your Documents folder.)*
 
-When you open the folder, all the empty working folders (`input_assets/`, `cli/`, `projects/`, `blender/`, `renders/`, etc.) are already created and ready to use.
+When you open the folder, all the empty working folders (`input_assets/`, `projects/`, `blender/`, `renders/`, etc.) are already created and ready to use.
 
 ---
 

@@ -27,7 +27,7 @@ Everything you need is in [`docs/`](docs/):
 
 ## 3-Step Overview
 
-1. **Install** [Blender 5.x](https://www.blender.org/download/), [SketchCraft](https://sketchcraft.dev/) (placed in `cli/`), and an AI assistant (**Antigravity**, **Claude Code**, or **OpenCode**).
+1. **Install** [Blender 5.x](https://www.blender.org/download/), [SketchCraft](https://sketchcraft.dev/), and an AI assistant (**Antigravity**, **Claude Code**, or **OpenCode**) — on Windows, just run `.\setup.ps1` to install Blender, `uv`, the Blender MCP addon, and generate your MCP config automatically.
 2. **Drop 3–5 photos** of your room into the `input_assets/` folder — **no floor plan or technical drawing needed to start**.
 3. **Open this folder** in your AI assistant and start chatting using the example prompts in **[docs/WORKFLOW_AND_PROMPTS.md](docs/WORKFLOW_AND_PROMPTS.md)**.
 
@@ -38,10 +38,10 @@ Everything you need is in [`docs/`](docs/):
 When you download or clone this project, all folders are already in place:
 
 - `input_assets/` — Put your room photos (and optional floor plan) here *(kept private on your computer)*.
-- `cli/` — Place the SketchCraft program here.
 - `projects/` & `blender/` — Where your 3D room files are automatically saved.
 - `renders/` — Where your daytime & evening images appear.
 - `docs/` — Plain-English guides and prompt examples.
+- `setup.ps1` — Tiny Windows setup script (installs software & prepares MCP config).
 - `AGENTS.md` — Behind-the-scenes instructions automatically read by your AI assistant.
 
 ---

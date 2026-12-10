@@ -6,6 +6,10 @@ Follow this quick guide only if you want your AI assistant to connect **live** t
 
 ---
 
+> **Windows shortcut:** Running `powershell -ExecutionPolicy Bypass -File .\setup.ps1` installs `uv`, downloads `blender_mcp_addon.py` for you, and generates a ready-to-paste `mcp_config.json` automatically.
+
+---
+
 ## 1. Connect Blender Live (`blender-mcp`)
 
 1. Download **`addon.py`** from [github.com/ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp).
@@ -20,13 +24,13 @@ Follow this quick guide only if you want your AI assistant to connect **live** t
 
 ## 2. Connect SketchCraft Live (Optional)
 
-If you also use the **SketchCraft Desktop App** to view or edit walls visually, your AI assistant can sync changes with it live every ~1 second using the `sketchcraft` binary you placed in `cli/`.
+If you also use the **SketchCraft Desktop App** to view or edit walls visually, your AI assistant can sync changes with it live every ~1 second using the `sketchcraft` CLI installed in your system `PATH`.
 
 ---
 
 ## 3. Paste the Config into Your AI Assistant
 
-Open your MCP settings in **Antigravity**, **Claude Code**, or **OpenCode**, paste the contents of [`templates/mcp_config.example.json`](../templates/mcp_config.example.json), and replace `/ABSOLUTE/PATH/TO/arch_agent` with the actual path to your `arch_agent` folder:
+Open your MCP settings in **Antigravity**, **Claude Code**, or **OpenCode**, paste the contents of your generated `mcp_config.json` (or [`templates/mcp_config.example.json`](../templates/mcp_config.example.json)), and replace `/ABSOLUTE/PATH/TO/arch_agent` with your folder path:
 
 ```json
 {
@@ -36,7 +40,7 @@ Open your MCP settings in **Antigravity**, **Claude Code**, or **OpenCode**, pas
       "args": ["blender-mcp"]
     },
     "sketchcraft": {
-      "command": "/ABSOLUTE/PATH/TO/arch_agent/cli/sketchcraft",
+      "command": "sketchcraft",
       "args": ["mcp", "--workspace", "/ABSOLUTE/PATH/TO/arch_agent"]
     }
   }

@@ -5,7 +5,7 @@
       "args": ["blender-mcp"]
     },
     "sketchcraft": {
-      "command": "/ABSOLUTE/PATH/TO/arch_agent/cli/sketchcraft",
+      "command": "sketchcraft",
       "args": ["mcp", "--workspace", "/ABSOLUTE/PATH/TO/arch_agent"]
     }
   }

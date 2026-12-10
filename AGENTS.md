@@ -123,6 +123,7 @@ arch_agent/
 ├── CHANGELOG.md                     # Version history
 ├── CONTRIBUTING.md                  # Contribution & validation guidelines
 ├── LICENSE                          # Apache-2.0 License
+├── setup.ps1                        # Tiny Windows setup & MCP config generator
 ├── docs/
 │   ├── GETTING_STARTED.md           # Plain-English installation guide
 │   ├── WORKFLOW_AND_PROMPTS.md      # Step-by-step agentic workflow & example prompts
@@ -141,8 +142,7 @@ arch_agent/
 │   ├── sync_sketchcraft.py          # Non-destructive FBX sync + UVs + window portals
 │   ├── render_interior.py           # Auto GPU/CPU Cycles + OpenImageDenoise renderer
 │   └── export_shopping_list_pdf.py  # Markdown -> print-ready A4 PDF converter
-├── cli/                             # (Git-ignored) Place sketchcraft CLI binary here
-├── input_assets/                    # (Git-ignored) Your site photos & floor plans
+├── input_assets/                    # (Git-ignored contents) Your site photos & floor plans
 ├── projects/                        # (Git-ignored) Your .sketchcraft CAD source files
 ├── exports/                         # (Git-ignored) Disposable FBX sync exports
 ├── blender/                         # (Git-ignored) Your persistent .blend look-dev scenes

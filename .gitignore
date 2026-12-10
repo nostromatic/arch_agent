@@ -9,8 +9,8 @@
 input_assets/*
 !input_assets/.gitkeep
 
-cli/*
-!cli/.gitkeep
+cli/
+mcp_config.json
 
 projects/*
 !projects/.gitkeep

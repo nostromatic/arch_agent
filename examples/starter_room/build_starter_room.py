@@ -19,6 +19,7 @@ import json
 import os
 import pathlib
 import platform
+import shutil
 import subprocess
 import sys
 
@@ -51,13 +52,22 @@ MATERIALS = {
 
 
 def find_sketchcraft_cli() -> pathlib.Path:
+    # 1. Prefer system PATH (recommended: install SketchCraft globally, not inside the repo)
+    found = shutil.which("sketchcraft")
+    if found:
+        return pathlib.Path(found)
+    # 2. Fallback to common user install directories or legacy local cli/ folder
     exe_name = "sketchcraft.exe" if platform.system() == "Windows" else "sketchcraft"
-    candidate = ROOT_DIR / "cli" / exe_name
-    if candidate.exists():
-        return candidate
+    candidates = [
+        pathlib.Path.home() / ".local" / "bin" / exe_name,
+        ROOT_DIR / "cli" / exe_name,
+    ]
+    for candidate in candidates:
+        if candidate.exists():
+            return candidate
     raise FileNotFoundError(
-        f"SketchCraft CLI not found at {candidate}. "
-        f"Download it from https://sketchcraft.dev/ and place it in cli/{exe_name}."
+        "SketchCraft CLI not found in PATH. "
+        "Download it from https://sketchcraft.dev/ and add it to your system PATH."
     )
 
 
